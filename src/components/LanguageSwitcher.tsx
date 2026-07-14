@@ -18,7 +18,7 @@ export function LanguageSwitcher() {
           key={candidate}
           href={pathname}
           locale={candidate}
-          aria-current={candidate === locale ? "true" : undefined}
+          aria-current={candidate === locale ? "page" : undefined}
           className={
             candidate === locale
               ? "rounded-full bg-emerald-900 px-2.5 py-1.5 font-semibold text-white sm:px-3"

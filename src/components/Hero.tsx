@@ -15,9 +15,11 @@ export function Hero() {
         sizes="100vw"
         className="object-cover"
       />
-      <div className="absolute inset-0 bg-gradient-to-t from-stone-950/80 via-stone-950/65 to-stone-950/50" />
+      {/* via-stone-950/80 + amber-100 keep the eyebrow ≥4.5:1 against the
+          lightest sky pixels behind the text (WCAG 1.4.3). */}
+      <div className="absolute inset-0 bg-gradient-to-t from-stone-950/80 via-stone-950/80 to-stone-950/50" />
       <div className="relative mx-auto max-w-3xl px-6 py-24 text-center">
-        <p className="mb-3 text-sm font-semibold uppercase tracking-widest text-amber-200">
+        <p className="mb-3 text-sm font-semibold uppercase tracking-widest text-amber-100">
           {t("eyebrow")}
         </p>
         <h1 className="text-4xl font-bold tracking-tight text-white sm:text-5xl lg:text-6xl">
