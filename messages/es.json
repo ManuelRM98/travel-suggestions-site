@@ -1,0 +1,72 @@
+{
+  "metadata": {
+    "title": "Descubre lugares increíbles para visitar en Colombia",
+    "description": "Explora una selección cuidada de destinos colombianos con fotos, calificaciones y reseñas. Desde playas del Caribe hasta pueblos cafeteros andinos y la selva amazónica."
+  },
+  "header": {
+    "skipToContent": "Saltar al contenido principal",
+    "brand": "Colombia Travel Companion",
+    "brandShort": "Colombia Travel",
+    "nav": {
+      "label": "Navegación principal",
+      "home": "Inicio",
+      "explore": "Explorar"
+    },
+    "signUp": "Regístrate",
+    "languageSwitcher": {
+      "label": "Idioma",
+      "en": "English",
+      "es": "Español"
+    }
+  },
+  "hero": {
+    "eyebrow": "Tu compañero de viaje por Colombia",
+    "title": "Descubre lugares increíbles para visitar en Colombia",
+    "subtitle": "Explora una selección cuidada de destinos — playas caribeñas, pueblos cafeteros andinos, selvas del Pacífico y el Amazonas — con fotos y calificaciones de otros viajeros.",
+    "exploreCta": "Explorar destinos",
+    "imageAlt": "Edificios coloniales llenos de color con balcones blancos en la ciudad amurallada de Cartagena"
+  },
+  "featured": {
+    "title": "Los destinos más queridos",
+    "subtitle": "Los lugares mejor calificados por los viajeros en toda Colombia.",
+    "reviews": "{count, plural, one {# reseña} other {# reseñas}}",
+    "ratingLabel": "Calificación de {rating} sobre 5 estrellas"
+  },
+  "regions": {
+    "title": "Explora por región",
+    "subtitle": "Seis regiones naturales, seis viajes completamente distintos.",
+    "caribbean": "Caribe",
+    "andean": "Andina",
+    "pacific": "Pacífica",
+    "orinoco": "Orinoquía",
+    "amazon": "Amazonía",
+    "insular": "Insular"
+  },
+  "activities": {
+    "title": "Explora por interés",
+    "subtitle": "Encuentra destinos que van con lo que te gusta hacer.",
+    "beach": "Playa",
+    "hiking": "Senderismo",
+    "history": "Historia",
+    "food": "Gastronomía",
+    "ecotourism": "Ecoturismo",
+    "diving": "Buceo"
+  },
+  "cta": {
+    "title": "Recibe sugerencias a la medida de tus gustos de viaje",
+    "subtitle": "Crea una cuenta gratuita para desbloquear recomendaciones personalizadas, guardar tus lugares favoritos y compartir tus propias reseñas.",
+    "button": "Regístrate gratis",
+    "note": "Las cuentas llegarán pronto. Navegar siempre es gratis, sin necesidad de iniciar sesión."
+  },
+  "explore": {
+    "title": "Explora los destinos",
+    "metaDescription": "Navega por todos los destinos colombianos con búsqueda y filtros por región, actividad y calificación — muy pronto en Colombia Travel Companion.",
+    "comingSoon": "La experiencia completa de exploración — búsqueda, filtros y todos los destinos — está en camino.",
+    "backHome": "Volver al inicio"
+  },
+  "footer": {
+    "tagline": "Ayudamos a los viajeros a descubrir lo mejor de Colombia.",
+    "explore": "Explorar",
+    "copyright": "© {year} Colombia Travel Companion. Las fotos se usan bajo licencia de sus respectivos autores."
+  }
+}

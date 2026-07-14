@@ -1,0 +1,72 @@
+{
+  "metadata": {
+    "title": "Discover great places to visit in Colombia",
+    "description": "Browse a curated catalog of Colombian destinations with photos, ratings, and reviews. From Caribbean beaches to Andean coffee towns and the Amazon rainforest."
+  },
+  "header": {
+    "skipToContent": "Skip to main content",
+    "brand": "Colombia Travel Companion",
+    "brandShort": "Colombia Travel",
+    "nav": {
+      "label": "Main navigation",
+      "home": "Home",
+      "explore": "Explore"
+    },
+    "signUp": "Sign up",
+    "languageSwitcher": {
+      "label": "Language",
+      "en": "English",
+      "es": "Español"
+    }
+  },
+  "hero": {
+    "eyebrow": "Your travel companion for Colombia",
+    "title": "Discover great places to visit in Colombia",
+    "subtitle": "Explore a curated catalog of destinations — Caribbean beaches, Andean coffee towns, Pacific jungles, and the Amazon — with photos and ratings from fellow travelers.",
+    "exploreCta": "Explore destinations",
+    "imageAlt": "Colorful colonial buildings with white balconies in Cartagena's walled old town"
+  },
+  "featured": {
+    "title": "Most-loved destinations",
+    "subtitle": "The places travelers rate highest across Colombia.",
+    "reviews": "{count, plural, one {# review} other {# reviews}}",
+    "ratingLabel": "Rated {rating} out of 5 stars"
+  },
+  "regions": {
+    "title": "Browse by region",
+    "subtitle": "Six natural regions, six completely different trips.",
+    "caribbean": "Caribbean",
+    "andean": "Andean",
+    "pacific": "Pacific",
+    "orinoco": "Orinoco",
+    "amazon": "Amazon",
+    "insular": "Insular"
+  },
+  "activities": {
+    "title": "Browse by interest",
+    "subtitle": "Find destinations that match what you love to do.",
+    "beach": "Beach",
+    "hiking": "Hiking",
+    "history": "History",
+    "food": "Food",
+    "ecotourism": "Ecotourism",
+    "diving": "Diving"
+  },
+  "cta": {
+    "title": "Get suggestions matched to your travel taste",
+    "subtitle": "Create a free account to unlock personalized recommendations, save your favorite places, and share your own reviews.",
+    "button": "Sign up — it's free",
+    "note": "Accounts are coming soon. Browsing is always free, no login needed."
+  },
+  "explore": {
+    "title": "Explore destinations",
+    "metaDescription": "Browse every Colombian destination with search and filters by region, activity, and rating — coming soon to Colombia Travel Companion.",
+    "comingSoon": "The full explore experience — search, filters, and every destination — is on its way.",
+    "backHome": "Back to home"
+  },
+  "footer": {
+    "tagline": "Helping travelers discover the best of Colombia.",
+    "explore": "Explore",
+    "copyright": "© {year} Colombia Travel Companion. Photos are licensed from their respective authors."
+  }
+}
