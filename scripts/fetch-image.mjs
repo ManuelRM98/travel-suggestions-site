@@ -19,7 +19,9 @@ if (!query || !outPath) {
 }
 const pickIndex = Number(indexArg ?? 0);
 
-const OK_LICENSES = /^(cc0|cc[ -]by(-sa)?([ -]\d\.\d)?|public domain|pd)/i;
+// Anchored at both ends so non-free variants (CC BY-NC, CC BY-ND, …)
+// can't match on the shared "CC BY" prefix.
+const OK_LICENSES = /^(cc0|cc[ -]by(-sa)?([ -]\d\.\d)?|public domain|pd)$/i;
 
 const api = new URL("https://commons.wikimedia.org/w/api.php");
 api.search = new URLSearchParams({

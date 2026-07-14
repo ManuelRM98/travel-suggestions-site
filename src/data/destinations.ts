@@ -210,7 +210,7 @@ export const destinations: Destination[] = [
     tags: ["beach", "diving", "food"],
     description: {
       en: "A Caribbean island ringed by the 'sea of seven colors', with reggae rhythms, reef diving, and tiny cays a boat ride away.",
-      es: "Una isla caribeña rodeada por el «mar de los siete colores», con ritmos de reggae, buceo en arrecifes y pequeños cayos a un paseo en lancha.",
+      es: "Una isla caribeña rodeada por el «mar de los siete colores», con ritmos de reggae, buceo en arrecifes y pequeños cayos a los que se llega en un corto paseo en lancha.",
     },
     avgRating: 4.5,
     reviewCount: 1732,
